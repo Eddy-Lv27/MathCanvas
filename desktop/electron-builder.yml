@@ -1,0 +1,26 @@
+appId: org.mathcanvas.notebook
+productName: MathCanvas
+asar: true
+npmRebuild: false
+directories:
+  output: ../release
+files:
+  - main.cjs
+extraResources:
+  - from: ${env.MATHCANVAS_PACKAGE_RUNTIME}
+    to: runtime
+  - from: ../frontend/dist
+    to: renderer
+win:
+  signAndEditExecutable: false
+  target: nsis-web
+nsisWeb:
+  artifactName: MathCanvas-Offline-Setup-${version}.${ext}
+  appPackageUrl: http://127.0.0.1:9/mathcanvas-offline-payload
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  allowElevation: false
+  createDesktopShortcut: false
+compression: normal
+publish: null

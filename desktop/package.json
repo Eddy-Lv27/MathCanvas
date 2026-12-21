@@ -1,0 +1,16 @@
+{
+  "name": "mathcanvas-desktop",
+  "productName": "MathCanvas",
+  "description": "Local handwritten mathematics notebook",
+  "version": "0.6.3",
+  "main": "main.cjs",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "package:win": "electron-builder --win nsis-web --x64"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  }
+}
